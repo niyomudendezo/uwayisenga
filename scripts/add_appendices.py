@@ -6,6 +6,8 @@ from docx.shared import Inches, Pt
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
+import utils.transport
+import utils.session
 SOURCE = Path('/home/edy/Videos/Joselyne.docx')
 OUTPUT = Path('/home/edy/Videos/Joselyne_UoK_Final_Project.docx')
 PROJECT = Path('/opt/lampp/htdocs/agrukrwanda')
